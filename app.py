@@ -97,7 +97,12 @@ st.markdown("""
 # ---------------------------------------------------------------------------
 
 def _check_credentials() -> bool:
-    """Return True if IBM credentials look real."""
+    """Return True if the active provider's credentials look real."""
+    provider = os.getenv("LLM_PROVIDER", "replicate")
+    if provider == "replicate":
+        token = os.getenv("REPLICATE_API_TOKEN", "")
+        return bool(token and not token.startswith("your_"))
+    # watsonx fallback
     api_key = os.getenv("IBM_WATSONX_API_KEY", "")
     proj_id = os.getenv("IBM_WATSONX_PROJECT_ID", "")
     return bool(api_key and proj_id and
@@ -129,20 +134,32 @@ with st.sidebar:
     )
     st.markdown("## ⚙️ Configuration")
 
+    provider = os.getenv("LLM_PROVIDER", "replicate")
     creds_ok = _check_credentials()
+
     if creds_ok:
-        st.success("IBM Cloud credentials loaded ✔")
+        st.success(f"Credentials loaded ✔")
     else:
-        st.error("IBM credentials missing / placeholder")
-        st.info("Edit **.env** and set:\n- `IBM_WATSONX_API_KEY`\n- `IBM_WATSONX_PROJECT_ID`")
+        st.error("Credentials missing / placeholder")
+        if provider == "replicate":
+            st.info("Edit **.env** and set:\n- `REPLICATE_API_TOKEN`\n\nGet one at https://replicate.com/account/api-tokens")
+        else:
+            st.info("Edit **.env** and set:\n- `IBM_WATSONX_API_KEY`\n- `IBM_WATSONX_PROJECT_ID`")
 
     st.markdown("---")
+    st.markdown("**Provider**")
+    st.code(provider.upper(), language=None)
+
     st.markdown("**Model**")
-    model_id = os.getenv("GRANITE_MODEL_ID", "ibm/granite-3-8b-instruct")
+    model_id = os.getenv("GRANITE_MODEL_ID", "ibm-granite/granite-4.2-8b")
     st.code(model_id, language=None)
 
-    st.markdown("**Endpoint**")
-    st.code(os.getenv("IBM_WATSONX_URL", "https://us-south.ml.cloud.ibm.com"), language=None)
+    if provider == "replicate":
+        st.markdown("**Replicate API**")
+        st.code("replicate.com", language=None)
+    else:
+        st.markdown("**Endpoint**")
+        st.code(os.getenv("IBM_WATSONX_URL", "https://us-south.ml.cloud.ibm.com"), language=None)
 
     st.markdown("---")
     max_papers = st.slider("Max papers to retrieve", 3, 20,
