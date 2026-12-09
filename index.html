@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Bean — Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">☕ Brew &amp; Bean</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-sub">Est. 2010 · Artisan Coffee</p>
+      <h1>Life Begins After<br/>That First Sip</h1>
+      <p class="hero-desc">Freshly roasted single-origin beans, lovingly brewed by hand. Find your perfect cup in the heart of the city.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Find Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container two-col">
+      <div class="about-text">
+        <span class="label">Our Story</span>
+        <h2>Passion in Every Pour</h2>
+        <p>Brew &amp; Bean started as a small neighbourhood cart in 2010. Today we operate a full café but have never lost that corner-shop warmth. We source beans directly from family farms in Ethiopia, Colombia, and Guatemala — paying fair prices and building lasting relationships.</p>
+        <p>Every barista on our team has completed rigorous training and genuinely loves what they do. Come in, slow down, and taste the difference.</p>
+        <div class="stats-row">
+          <div class="stat"><strong>14+</strong><span>Years Brewing</span></div>
+          <div class="stat"><strong>12</strong><span>Origin Countries</span></div>
+          <div class="stat"><strong>50k+</strong><span>Happy Customers</span></div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-img-box">
+          <div class="img-placeholder large">
+            <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="220" fill="#86c89a" rx="12"/>
+              <text x="100" y="115" text-anchor="middle" font-size="64" fill="#fff">☕</text>
+            </svg>
+          </div>
+          <div class="img-placeholder small">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <rect width="120" height="120" fill="#2e7d52" rx="12"/>
+              <text x="60" y="68" text-anchor="middle" font-size="48" fill="#fff">🌱</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <span class="label center">What We Serve</span>
+      <h2 class="center">Our Menu</h2>
+      <div class="tab-bar">
+        <button class="tab active" data-tab="hot">Hot Drinks</button>
+        <button class="tab" data-tab="cold">Cold Drinks</button>
+        <button class="tab" data-tab="food">Food</button>
+      </div>
+
+      <!-- Hot -->
+      <div class="menu-grid" id="tab-hot">
+        <div class="card">
+          <div class="card-icon">☕</div>
+          <div class="card-body">
+            <h3>Espresso</h3>
+            <p>Double shot of our house blend, rich crema on top.</p>
+            <span class="price">$3.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍵</div>
+          <div class="card-body">
+            <h3>Flat White</h3>
+            <p>Velvety microfoam poured over a double ristretto.</p>
+            <span class="price">$4.75</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">☕</div>
+          <div class="card-body">
+            <h3>Cappuccino</h3>
+            <p>Equal parts espresso, steamed milk, and silky foam.</p>
+            <span class="price">$4.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫖</div>
+          <div class="card-body">
+            <h3>Pour Over</h3>
+            <p>Single origin, hand-poured, full flavour clarity.</p>
+            <span class="price">$5.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">☕</div>
+          <div class="card-body">
+            <h3>Latte</h3>
+            <p>Smooth espresso topped with steamed whole milk.</p>
+            <span class="price">$5.00</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍫</div>
+          <div class="card-body">
+            <h3>Mocha</h3>
+            <p>Espresso, dark chocolate, steamed milk &amp; whipped cream.</p>
+            <span class="price">$5.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cold -->
+      <div class="menu-grid hidden" id="tab-cold">
+        <div class="card">
+          <div class="card-icon">🧊</div>
+          <div class="card-body">
+            <h3>Cold Brew</h3>
+            <p>Steeped 18 hours for a smooth, low-acid finish.</p>
+            <span class="price">$5.00</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥤</div>
+          <div class="card-body">
+            <h3>Iced Latte</h3>
+            <p>Double espresso over ice, topped with cold milk.</p>
+            <span class="price">$5.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍹</div>
+          <div class="card-body">
+            <h3>Nitro Cold Brew</h3>
+            <p>Nitrogen-infused cold brew — creamy, cascading.</p>
+            <span class="price">$6.00</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥤</div>
+          <div class="card-body">
+            <h3>Iced Matcha Latte</h3>
+            <p>Ceremonial grade matcha with oat milk over ice.</p>
+            <span class="price">$5.75</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧋</div>
+          <div class="card-body">
+            <h3>Frappe</h3>
+            <p>Blended espresso, milk, ice &amp; a touch of vanilla.</p>
+            <span class="price">$6.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍊</div>
+          <div class="card-body">
+            <h3>Espresso Tonic</h3>
+            <p>Double shot over sparkling tonic &amp; fresh orange peel.</p>
+            <span class="price">$5.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Food -->
+      <div class="menu-grid hidden" id="tab-food">
+        <div class="card">
+          <div class="card-icon">🥐</div>
+          <div class="card-body">
+            <h3>Butter Croissant</h3>
+            <p>Flaky, golden layers, baked fresh each morning.</p>
+            <span class="price">$3.25</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🫐</div>
+          <div class="card-body">
+            <h3>Blueberry Muffin</h3>
+            <p>Bursting with wild blueberries &amp; a crunchy sugar top.</p>
+            <span class="price">$3.75</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍞</div>
+          <div class="card-body">
+            <h3>Avocado Toast</h3>
+            <p>Sourdough, smashed avo, chilli flakes &amp; lemon zest.</p>
+            <span class="price">$8.50</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥪</div>
+          <div class="card-body">
+            <h3>Grilled Panini</h3>
+            <p>Mozzarella, sun-dried tomato &amp; basil pesto on ciabatta.</p>
+            <span class="price">$9.00</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍰</div>
+          <div class="card-body">
+            <h3>Cheesecake Slice</h3>
+            <p>New York style, graham cracker crust, berry compote.</p>
+            <span class="price">$6.00</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🍪</div>
+          <div class="card-body">
+            <h3>Chocolate Chip Cookie</h3>
+            <p>Warm, gooey, oversized — just like it should be.</p>
+            <span class="price">$2.75</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <span class="label center">The Vibe</span>
+      <h2 class="center">Life at Brew &amp; Bean</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-1"><div class="gallery-placeholder">☕<span>Morning Ritual</span></div></div>
+        <div class="gallery-item gi-2"><div class="gallery-placeholder">🌿<span>Fresh Beans</span></div></div>
+        <div class="gallery-item gi-3"><div class="gallery-placeholder">🧁<span>House Bakes</span></div></div>
+        <div class="gallery-item gi-4"><div class="gallery-placeholder">🪴<span>Our Space</span></div></div>
+        <div class="gallery-item gi-5"><div class="gallery-placeholder">👩‍🍳<span>The Team</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <span class="label center">What People Say</span>
+      <h2 class="center">Our Regulars Love Us</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"Hands down the best flat white in the city. I come here every morning and the baristas know my order by heart."</p>
+          <div class="testimonial-author">
+            <div class="avatar">JL</div>
+            <div><strong>Jamie L.</strong><br/><small>Regular since 2018</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"Love the ambiance — quiet enough to work, but lively enough to feel inspired. And the cold brew is insane."</p>
+          <div class="testimonial-author">
+            <div class="avatar">SR</div>
+            <div><strong>Sara R.</strong><br/><small>Freelancer &amp; coffee nerd</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p>"The avocado toast and a pour over is my weekend ritual. Consistently incredible every single time."</p>
+          <div class="testimonial-author">
+            <div class="avatar">MK</div>
+            <div><strong>Marcus K.</strong><br/><small>Brunch enthusiast</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container two-col">
+      <div class="contact-info">
+        <span class="label">Get In Touch</span>
+        <h2>Visit Us</h2>
+        <div class="info-block">
+          <div class="info-row"><span class="icon">📍</span><div><strong>Address</strong><br/>42 Maple Street, Downtown<br/>New York, NY 10001</div></div>
+          <div class="info-row"><span class="icon">🕗</span><div><strong>Hours</strong><br/>Mon–Fri: 7:00 AM – 8:00 PM<br/>Sat–Sun: 8:00 AM – 9:00 PM</div></div>
+          <div class="info-row"><span class="icon">📞</span><div><strong>Phone</strong><br/>(212) 555-0192</div></div>
+          <div class="info-row"><span class="icon">✉️</span><div><strong>Email</strong><br/>hello@brewandbean.com</div></div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send a Message</h3>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <input type="text" placeholder="Subject" />
+          <textarea rows="5" placeholder="Your message…" required></textarea>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p class="form-success hidden" id="form-success">Thanks! We'll be in touch soon. ☕</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">☕ Brew &amp; Bean</span>
+        <p>Artisan coffee, crafted with care.<br/>Est. 2010 · New York City</p>
+      </div>
+      <div class="footer-links">
+        <strong>Quick Links</strong>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <strong>Follow Us</strong>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brew &amp; Bean. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
